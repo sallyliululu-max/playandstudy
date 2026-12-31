@@ -1328,7 +1328,7 @@ sizes();home();
 </script>
 <script>
 /* 声音和字体在 media.js 里：第一次下载后存进浏览器，以后直接从本机读取 */
-(()=>{const VER='2ca8d0997e',N=257,LEN=3059099,URL0='media.js?v='+VER,FN={KL:[['KL',400],['RH',700]],RH:[['RH',500]],WK:[['WK',400]],A4:[['Andika',400]],A7:[['Andika',700]]};
+(()=>{const VER='96d94ee401',N=257,LEN=3108379,URL0='media.js?v='+VER,FN={KL:[['KL',400],['RH',700]],RH:[['RH',500]],WK:[['WK',400]],A4:[['Andika',400]],A7:[['Andika',700]]};
 let got=0,bytes=0,state='load',keep=[];
 window.mediaMsg=()=>state==='fail'?'没找到声音文件 media.js':`声音下载中 ${Math.min(99,Math.round(bytes/LEN*100))}%`;
 const use=(k,v)=>{got++;if(k[0]==='f')addF(v,...FN[k.slice(2)]);else{AUD[+k.slice(2)]=v;if(want&&SAYI[want]===+k.slice(2))say(want)}};
